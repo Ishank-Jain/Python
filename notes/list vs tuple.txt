@@ -1,0 +1,30 @@
+| Feature          | List                                           | Tuple                            |
+| ---------------- | ---------------------------------------------- | -------------------------------- |
+| Mutability       | Mutable (change ho sakti hai)                  | Immutable (change nahi ho sakti) |
+| Syntax           | `[]`                                           | `()`                             |
+| Example          | `a = [1,2,3]`                                  | `b = (1,2,3)`                    |
+| Modification     | `a[0] = 10` valid                              | `b[0] = 10` ❌ error              |
+| Speed            | Thodi slow                                     | Faster than list                 |
+| Memory           | Zyada memory leti hai                          | Kam memory leti hai              |
+| Safety           | Data unsafe (accidentally change ho sakta hai) | Data safe (fixed hota hai)       |
+| Use case         | Jab data change karna ho                       | Jab data constant ho             |
+| Built-in methods | Zyada (`append, remove, pop…`)                 | Kam (`count, index`)             |
+| Hashable         | ❌ (directly use as dict key nahi)             | ✅ (dict key ban sakti hai)       |
+
+Real life samjho:
+
+* List = Whiteboard → likho, mitaao, update karo
+* Tuple = Printed paper → once print ho gaya, change nahi
+
+Kab kya use kare:
+
+* Data dynamic ho → **List**
+* Data fixed ho → **Tuple**
+* Performance + security chahiye → **Tuple**
+* Frequent insert/delete chahiye → **List**
+
+One-liner:
+
+* List flexible hai
+* Tuple strict hai
+  Aur strict cheez hi fast aur safe hoti hai

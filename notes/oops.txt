@@ -1,0 +1,12 @@
+access specifiers vali kahani :
+
+| Original variable | Python ke andar ban jaata hai                 |
+| ----------------- | --------------------------------------------- |
+| `__name`          | `_Student__name`                              |
+| `_id`             | `_id` (sirf convention, real protection nahi) |
+| `age`             | `age`                                         |
+
+
+Python me protected real nahi hai
+Ye bas developer ko discipline me rakhne ka signal hai
+Java/C++ jaise strict access control Python me exist nahi karta
